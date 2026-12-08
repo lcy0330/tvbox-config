@@ -1,7 +1,9 @@
 name: Update TVBox subscriptions and publish Pages
 
-"on":
+on:
   schedule:
+    # 北京时间 10:00 / 22:00。整点是 GitHub 调度高峰，常被延迟排队；
+    # 如果发现两次运行容易撞在一起，可改成错峰：17 1,13 * * *
     - cron: "0 2,14 * * *"
   workflow_dispatch:
   push:
@@ -18,6 +20,7 @@ permissions:
   pages: write
   id-token: write
 
+# 同一时间只允许一个运行，避免两次运行互相把对方的 main 甩在后面
 concurrency:
   group: tvbox-update
   cancel-in-progress: false
@@ -27,12 +30,17 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     env:
       PUBLIC_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          # 完整历史：下面要用 fetch + reset 对齐远端，浅克隆会让这步无从谈起
+          fetch-depth: 0
+          # 显式锁定 main：这样"重新运行"旧 run 时也不会停在那个旧快照上
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -46,16 +54,60 @@ jobs:
       - name: Build subscriptions
         run: python scripts/update.py
 
+      # 关键修复：先和远端 main 对齐再提交，失败自动重试。
+      # 原写法直接 push origin main，只要 checkout 之后 main 有任何新提交
+      # （另一次运行、重跑、网页手动编辑）就必然 ! [rejected] (fetch first)。
       - name: Commit updated output
+        id: commit
+        continue-on-error: true
+        shell: bash
         run: |
+          set -uo pipefail
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output
-          if git diff --cached --quiet; then
-            echo "No subscription changes"
+
+          if [ -z "$(git status --porcelain output)" ]; then
+            echo "订阅内容无变化，跳过提交"
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          for attempt in 1 2 3 4 5; do
+            echo "=== 第 ${attempt} 次尝试：同步远端 main 后提交 ==="
+            git fetch --no-tags --prune origin main
+            # 把 HEAD 和索引对齐到远端最新提交，工作区保留刚生成的 output
+            git reset --mixed FETCH_HEAD
+            git add -A output
+
+            if git diff --cached --quiet; then
+              echo "远端 main 已包含相同的订阅内容，无需提交"
+              echo "committed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+
+            git commit -m "chore: update TVBox subscriptions" \
+              || { echo "git commit 失败" >&2; exit 1; }
+
+            if git push origin HEAD:main; then
+              echo "已推送 $(git rev-parse --short HEAD) 到 main"
+              echo "committed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+
+            echo "push 被拒绝（远端又前进了），$((attempt * 3)) 秒后重试" >&2
+            sleep $((attempt * 3))
+          done
+
+          echo "连续 5 次推送失败，放弃提交（Pages 仍会按本次生成结果部署）" >&2
+          exit 1
+
+      - name: Report commit status
+        if: always()
+        run: |
+          if [ "${{ steps.commit.outcome }}" = "success" ]; then
+            echo "订阅结果已提交到 main"
           else
-            git commit -m "chore: update TVBox subscriptions"
-            git push origin main
+            echo "::warning title=提交未完成::output 未能推送到 main，但 Pages 会继续按本次生成结果部署"
           fi
 
       - name: Prepare GitHub Pages artifact
@@ -66,6 +118,32 @@ jobs:
         with:
           path: output
 
+      # Pages 侧偶发 "Deployment failed, try again later"（12-04、12-06 各一次），
+      # 那两次 output 其实已经提交成功，只是部署失败拖红了整条流水线。
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+
+      - name: Deploy GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### TVBox 订阅更新"
+            echo ""
+            echo "| 环节 | 结果 |"
+            echo "| --- | --- |"
+            echo "| 抓取与生成 | success |"
+            echo "| 提交到 main | ${{ steps.commit.outcome }} |"
+            echo "| 部署 Pages | ${{ steps.deployment.outcome }} |"
+            echo "| Pages 重试 | ${{ steps.deployment_retry.outcome }} |"
+          } >> "$GITHUB_STEP_SUMMARY"
