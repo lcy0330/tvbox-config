@@ -1272,7 +1272,7 @@
       "name": "libvio[js]",
       "type": 3,
       "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/libvio.js",
+      "ext": "https://qist.wyfc.qzz.io/js/LIBVIO.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
