@@ -1,5 +1,5 @@
 {
-  "spider": "https://qist.wyfc.qzz.io/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
+  "spider": "https://qist.wyfc.qzz.io/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
   "logo": "https://cdn.pixabay.com/photo/2020/08/09/11/43/woman-5475306_1280.jpg",
   "lives": [
     {
@@ -351,30 +351,26 @@
       "key": "drpy_js_ss直播",
       "name": "ss直播",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/ss直播.js",
+      "api": "https://qist.wyfc.qzz.io/js/ss直播.js",
       "timeout": 30
     },
     {
       "key": "drpy_js_Missav",
       "name": "Missav",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/Missav.js"
+      "api": "https://qist.wyfc.qzz.io/js/Missav.js"
     },
     {
       "key": "drpy_js_玩偶姐姐",
       "name": "玩偶姐姐",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/玩偶姐姐.js"
+      "api": "https://qist.wyfc.qzz.io/js/玩偶姐姐.js"
     },
     {
       "key": "drpy_js_朱古力",
       "name": "朱古力",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/朱古力.js"
+      "api": "https://qist.wyfc.qzz.io/js/朱古力.js"
     },
     {
       "key": "155zy.com",

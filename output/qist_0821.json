@@ -546,21 +546,6 @@
       "changeable": 0
     },
     {
-      "key": "有声小说js",
-      "name": "🎧有声┃小说",
-      "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/有声小说吧.js",
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "timeout": 10,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "Aid",
       "name": "🚑急救┃教学",
       "type": 3,
@@ -828,67 +813,53 @@
       "key": "drpy_js_360影视",
       "name": "官源┃360[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/360影视.js"
+      "api": "https://qist.wyfc.qzz.io/js/360影视.js"
     },
     {
       "key": "drpy_js_奇珍异兽",
       "name": "官源┃爱奇艺[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/奇珍异兽.js"
+      "api": "https://qist.wyfc.qzz.io/js/奇珍异兽.js"
     },
     {
       "key": "drpy_js_百忙无果",
       "name": "官源┃芒果[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/百忙无果.js"
+      "api": "https://qist.wyfc.qzz.io/js/百忙无果.js"
     },
     {
       "key": "drpy_js_腾云驾雾",
       "name": "官源┃腾讯[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/腾云驾雾.js"
-    },
-    {
-      "key": "drpy_js_菜狗",
-      "name": "官源┃搜狗[js]",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/菜狗.js"
+      "api": "https://qist.wyfc.qzz.io/js/腾云驾雾.js"
     },
     {
       "key": "drpy_js_优酷",
       "name": "官源┃优酷[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/优酷.js"
+      "api": "https://qist.wyfc.qzz.io/js/优酷.js"
     },
     {
       "key": "drpy_js_我的哔哩",
       "name": "弹幕┃我的哔哩[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/我的哔哩.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
       },
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/我的哔哩.js"
+      "changeable": 0
     },
     {
       "key": "drpy_js_哔哩直播",
       "name": "弹幕┃哔哩直播[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/哔哩直播.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
       },
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/哔哩直播.js"
+      "changeable": 0
     },
     {
       "key": "drpy_js_JustLive",
@@ -906,210 +877,145 @@
       "key": "drpy_js_斗鱼直播",
       "name": "直播┃斗鱼[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/斗鱼直播.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
       },
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/斗鱼直播.js"
+      "changeable": 0
     },
     {
       "key": "drpy_js_虎牙直播",
       "name": "直播┃虎牙[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/虎牙直播.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
       },
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/虎牙直播.js"
+      "changeable": 0
     },
     {
       "key": "drpy_js_童趣",
       "name": "少儿┃童趣[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/童趣.js"
+      "api": "https://qist.wyfc.qzz.io/js/童趣.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_兔小贝",
       "name": "少儿┃兔小贝[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/兔小贝.js"
+      "api": "https://qist.wyfc.qzz.io/js/兔小贝.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_AnFuns",
       "name": "动漫┃AnFuns[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/AnFuns.js"
-    },
-    {
-      "key": "drpy_js_NT动漫",
-      "name": "动漫┃NT动漫[js]",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/NT动漫.js"
+      "api": "https://qist.wyfc.qzz.io/js/AnFuns.js"
     },
     {
       "key": "drpy_js_NyaFun",
       "name": "动漫┃NyaFun[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/NyaFun.js"
+      "api": "https://qist.wyfc.qzz.io/js/NyaFun.js"
     },
     {
       "key": "drpy_js_i275听书",
       "name": "听书┃i275听书[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/i275听书.js",
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 1
-      },
-      "ext": "https://qist.wyfc.qzz.io/js/i275听书.js"
-    },
-    {
-      "key": "drpy_js_爱上你听书网",
-      "name": "听书┃爱上你听书[js]",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "ext": "https://qist.wyfc.qzz.io/js/爱上你听书网.js"
+      }
     },
     {
       "key": "drpy_js_博看听书",
       "name": "听书┃博看听书[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/博看听书.js",
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 1
-      },
-      "ext": "https://qist.wyfc.qzz.io/js/博看听书.js"
-    },
-    {
-      "key": "有声小说js",
-      "name": "听书┃有声小说[js]",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/有声小说吧.js",
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
+      }
     },
     {
       "key": "drpy_js_评书随身听",
       "name": "评书┃评书随身听[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/评书随身听.js"
+      "api": "https://qist.wyfc.qzz.io/js/评书随身听.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_相声随身听",
       "name": "相声┃相声随身听[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/相声随身听.js"
+      "api": "https://qist.wyfc.qzz.io/js/相声随身听.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_好趣网",
       "name": "电视┃好趣网[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/好趣网.js",
       "changeable": 0,
       "style": {
         "type": "oval",
         "ratio": 1.1
-      },
-      "ext": "https://qist.wyfc.qzz.io/js/好趣网.js"
+      }
     },
     {
       "key": "drpy_js_广播迷FM",
       "name": "广播┃广播迷FM[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/广播迷FM.js"
+      "api": "https://qist.wyfc.qzz.io/js/广播迷FM.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_蜻蜓FM",
       "name": "广播┃蜻蜓FM[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/蜻蜓FM.js"
+      "api": "https://qist.wyfc.qzz.io/js/蜻蜓FM.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_DJ音乐",
       "name": "音频┃DJ音乐[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/DJ音乐.js"
+      "api": "https://qist.wyfc.qzz.io/js/DJ音乐.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_短视频",
       "name": "聚合┃短视频[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/短视频.js"
+      "api": "https://qist.wyfc.qzz.io/js/短视频.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_酷6网",
       "name": "聚合┃酷6网[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/酷6网.js"
+      "api": "https://qist.wyfc.qzz.io/js/酷6网.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_网易公版影像",
       "name": "聚合┃网易公版[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/网易公版影像.js"
+      "api": "https://qist.wyfc.qzz.io/js/网易公版影像.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_酷奇MV",
       "name": "MV┃酷奇[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://qist.wyfc.qzz.io/js/酷奇MV.js"
-    },
-    {
-      "key": "bb",
-      "name": "配置接口完全免费",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/drpy.js"
-    },
-    {
-      "key": "cc",
-      "name": "请勿相信视频中任何广告",
-      "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/drpy.js"
+      "api": "https://qist.wyfc.qzz.io/js/酷奇MV.js",
+      "changeable": 0
     }
   ],
   "parses": [
