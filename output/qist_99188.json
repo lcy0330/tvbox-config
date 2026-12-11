@@ -533,6 +533,16 @@
       "timeout": 60
     },
     {
+      "key": "py_黄果",
+      "name": "黄果 • 短剧",
+      "type": 3,
+      "api": "https://qist.wyfc.qzz.io/py/黄果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60
+    },
+    {
       "key": "155zy.com",
       "name": "♥155(直连)",
       "type": 1,
