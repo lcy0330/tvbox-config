@@ -56,9 +56,8 @@
       "key": "drpy_js_磁力熊搜索",
       "name": "熊搜",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/cilixiong.js",
       "indexs": 1,
-      "ext": "https://qist.wyfc.qzz.io/js/cilixiong.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1
@@ -199,8 +198,7 @@
       "key": "88js",
       "name": "88看球",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/88看球.js",
+      "api": "https://qist.wyfc.qzz.io/js/88看球.js",
       "style": {
         "type": "list"
       },
@@ -212,12 +210,11 @@
       "key": "drpy_js_310直播",
       "name": "310直播",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
+      "api": "https://qist.wyfc.qzz.io/js/310直播.js",
       "changeable": 0,
       "style": {
         "type": "list"
-      },
-      "ext": "https://qist.wyfc.qzz.io/js/310直播.js"
+      }
     },
     {
       "key": "csp_XPath_企鹅体育",
@@ -1193,8 +1190,7 @@
       "key": "drpy_js_4KHDR",
       "name": "4KHDR[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/4khdr.js",
+      "api": "https://qist.wyfc.qzz.io/js/4khdr.js",
       "playerType": "1",
       "searchable": 1,
       "quickSearch": 1,
@@ -1205,8 +1201,7 @@
       "key": "drpy_js_MP4US",
       "name": "MP4电影[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/mp4us.js",
+      "api": "https://qist.wyfc.qzz.io/js/mp4us.js",
       "playerType": "1",
       "searchable": 1,
       "quickSearch": 1,
@@ -1217,8 +1212,7 @@
       "key": "drpy_js_电影港",
       "name": "电影港[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/dygang.js",
+      "api": "https://qist.wyfc.qzz.io/js/dygang.js",
       "playerType": "1",
       "searchable": 1,
       "quickSearch": 1,
@@ -1229,8 +1223,7 @@
       "key": "drpy_js_kuba",
       "name": "酷吧[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/kuba.js",
+      "api": "https://qist.wyfc.qzz.io/js/kuba.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1239,8 +1232,7 @@
       "key": "drpy_js_xb6v",
       "name": "新版6v[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/xb6v.js",
+      "api": "https://qist.wyfc.qzz.io/js/xb6v.js",
       "playerType": "1",
       "searchable": 1,
       "quickSearch": 1,
@@ -1251,8 +1243,7 @@
       "key": "drpy_js_美剧迷p",
       "name": "美剧迷[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/meijumi.js",
+      "api": "https://qist.wyfc.qzz.io/js/meijumi.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1261,8 +1252,7 @@
       "key": "drpy_js_ddys",
       "name": "低端[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/ddys.js",
+      "api": "https://qist.wyfc.qzz.io/js/ddys.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1271,8 +1261,7 @@
       "key": "drpy_js_libvio",
       "name": "libvio[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/LIBVIO.js",
+      "api": "https://qist.wyfc.qzz.io/js/LIBVIO.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1281,8 +1270,7 @@
       "key": "drpy_js_tzfile",
       "name": "团长[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/tzfile.js",
+      "api": "https://qist.wyfc.qzz.io/js/tzfile.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1291,8 +1279,7 @@
       "key": "drpy_js_dydhhy",
       "name": "dydhhy[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/dydhhy.js",
+      "api": "https://qist.wyfc.qzz.io/js/dydhhy.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1301,8 +1288,7 @@
       "key": "drpy_js_97tvs",
       "name": "97tvs[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/97tvs.js",
+      "api": "https://qist.wyfc.qzz.io/js/97tvs.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1311,8 +1297,7 @@
       "key": "drpy_js_rrdyw",
       "name": "rrdyw[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/rrdyw.js",
+      "api": "https://qist.wyfc.qzz.io/js/rrdyw.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1321,8 +1306,7 @@
       "key": "drpy_js_校长影视",
       "name": "校长[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/xzys.js",
+      "api": "https://qist.wyfc.qzz.io/js/xzys.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1331,8 +1315,7 @@
       "key": "drpy_js_yyetsp",
       "name": "人人搜[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/yyets.js",
+      "api": "https://qist.wyfc.qzz.io/js/yyets.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1341,8 +1324,7 @@
       "key": "drpy_js_奇妙搜[夸]",
       "name": "奇妙搜[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/qimiao.js",
+      "api": "https://qist.wyfc.qzz.io/js/qimiao.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1351,8 +1333,7 @@
       "key": "drpy_js_愛盤搜",
       "name": "爱盘搜[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/aipanso.js",
+      "api": "https://qist.wyfc.qzz.io/js/aipanso.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1361,8 +1342,7 @@
       "key": "drpy_js_趣盤搜",
       "name": "趣盘搜[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/funletu.js",
+      "api": "https://qist.wyfc.qzz.io/js/funletu.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
@@ -1371,8 +1351,7 @@
       "key": "drpy_js_meow",
       "name": "meow搜[js]",
       "type": 3,
-      "api": "https://qist.wyfc.qzz.io/lib/drpy2.min.js",
-      "ext": "https://qist.wyfc.qzz.io/js/meow.js",
+      "api": "https://qist.wyfc.qzz.io/js/meow.js",
       "quickSearch": 1,
       "changeable": 1,
       "timeout": 30
